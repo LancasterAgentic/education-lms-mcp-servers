@@ -18,6 +18,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse Education & LMS by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/education-lms/](https://lancasteragentic.github.io/education-lms/) and live at [https://universalmcp.app/category/education-and-nonprofit-civic](https://universalmcp.app/category/education-and-nonprofit-civic):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[K-12 School Administration & SIS Platforms](https://github.com/LancasterAgentic/education-lms-mcp-servers/blob/main/industries/k12-school-administration-mcp-servers.md)** | 629 | [Docs Page](https://lancasteragentic.github.io/education-lms/k12-school-administration/) |
+| **[Higher Education, Admissions & Campus LMS](https://github.com/LancasterAgentic/education-lms-mcp-servers/blob/main/industries/higher-ed-student-sis-mcp-servers.md)** | 453 | [Docs Page](https://lancasteragentic.github.io/education-lms/higher-ed-student-sis/) |
+| **[Corporate LMS, Employee Training & Enablement](https://github.com/LancasterAgentic/education-lms-mcp-servers/blob/main/industries/corporate-lms-training-mcp-servers.md)** | 157 | [Docs Page](https://lancasteragentic.github.io/education-lms/corporate-lms-training/) |
+| **[Online Courses, Creator Academies & Coaching](https://github.com/LancasterAgentic/education-lms-mcp-servers/blob/main/industries/online-courses-coaching-mcp-servers.md)** | 147 | [Docs Page](https://lancasteragentic.github.io/education-lms/online-courses-coaching/) |
+| **[Assessments, Testing, Proctoring & Credentialing](https://github.com/LancasterAgentic/education-lms-mcp-servers/blob/main/industries/assessment-proctoring-grading-mcp-servers.md)** | 326 | [Docs Page](https://lancasteragentic.github.io/education-lms/assessment-proctoring-grading/) |
+| **[Childcare, Daycare & Preschool Management](https://github.com/LancasterAgentic/education-lms-mcp-servers/blob/main/industries/childcare-preschool-centers-mcp-servers.md)** | 146 | [Docs Page](https://lancasteragentic.github.io/education-lms/childcare-preschool-centers/) |
+| **[Tutoring Centers, Music Schools & Test Prep](https://github.com/LancasterAgentic/education-lms-mcp-servers/blob/main/industries/tutoring-test-prep-mcp-servers.md)** | 131 | [Docs Page](https://lancasteragentic.github.io/education-lms/tutoring-test-prep/) |
+| **[Summer Camps, Youth Sports & Afterschool](https://github.com/LancasterAgentic/education-lms-mcp-servers/blob/main/industries/camp-afterschool-programs-mcp-servers.md)** | 69 | [Docs Page](https://lancasteragentic.github.io/education-lms/camp-afterschool-programs/) |
+| **[Libraries, EdTech Infrastructure & Campus Ops](https://github.com/LancasterAgentic/education-lms-mcp-servers/blob/main/industries/library-campus-operations-mcp-servers.md)** | 131 | [Docs Page](https://lancasteragentic.github.io/education-lms/library-campus-operations/) |
+| **[Continuing Education (CE/CME) & Trade Schools](https://github.com/LancasterAgentic/education-lms-mcp-servers/blob/main/industries/certification-continuing-ed-mcp-servers.md)** | 58 | [Docs Page](https://lancasteragentic.github.io/education-lms/certification-continuing-ed/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured Education & LMS Software Integrations
 
 | Software | Category | Description | Connect |
