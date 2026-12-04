@@ -1,205 +1,60 @@
-# Free Education & LMS MCP Servers for ChatGPT, Claude & AI Agents
+# Education & LMS MCP Servers for ChatGPT, Claude & Gemini (1,814 Software Tools)
 
-[![UniversalMCP MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
+[![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
-[![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free%20for%20Everyone-16a34a)](https://universalmcp.app)
+[![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-**Free Education & LMS MCP Servers for ChatGPT, Claude & AI Agents: Connect 266 Education & LMS Apps via Model Context Protocol.**
+Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **1,814 learning management systems, higher-ed, K-12, course platforms, and EdTech software** over stateless remote Streamable HTTP MCP.
 
-Connect ChatGPT, Claude, Claude Code, Cursor, VS Code, Windsurf, and AI agents directly to **266 learning management systems (LMS), online courses, K-12 SIS, higher education, childcare, and training platforms** over stateless remote Streamable HTTP MCP. Powered by [UniversalMCP](https://universalmcp.app), every endpoint is **100% free for everyone** with view-only defaults, per-user/per-area permissions, and zero stored business records.
+Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,607** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
-- **Website & Full Directory (16,893+ Apps):** [https://universalmcp.app](https://universalmcp.app)
-- **Flagship Multi-App Hub Endpoint:** `https://api.universalmcp.app/mcp`
-- **Dedicated Per-App Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
-- **Authentication:** OAuth 2.0 / 2.1 Dynamic Discovery (`/.well-known/oauth-protected-resource`) with bring-your-own credentials
-- **Pricing:** **100% free for everyone** (individuals and teams, unlimited apps, unlimited users, no credit card required)
+- **Website & Full Catalog (120,607 Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
+- **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
+- **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
 - **Machine-Readable Catalog:** [`catalog.json`](./catalog.json)
-- **Operator:** **Lancaster Agentic LLC** (`ops@universalmcp.app`)
+- **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
 
 ---
 
-## Browse All 266 Education & LMS MCP Servers by Stack
+## Featured Education & LMS Software Integrations
 
-Every single education & lms integration is organized into fast-loading Markdown tables inside [`stacks/`](./stacks/) so GitHub renders 100% of endpoints with zero truncation:
-
-| Micro-Category Stack | Apps | Top Recognizable Software | Endpoint Table |
-|---|---:|---|---|
-| **LMS & Online Course Platforms** | 203 | Moodle, TalentLMS, KnowBe4, Skilljar, Hotmart | [lms-and-online-course-platforms.md](./stacks/lms-and-online-course-platforms.md) |
-| **K-12, Higher Ed, Tutoring & Childcare** | 63 | Connecteam, Blackbaud Education Management (ONScool / SIS), Brightwheel, Frontline Education, TeacherEase | [k12-higher-ed-and-school-operations.md](./stacks/k12-higher-ed-and-school-operations.md) |
-
----
-
-## Featured Education & LMS MCP Servers (Quick Preview)
-
-| Software | Auth | Free MCP Endpoint | Official API Docs | Connect Free |
-|---|---|---|---|---|
-| **Moodle** | OAuth 2.0 | `https://api.universalmcp.app/mcp/moodle` | [API Docs](https://moodledev.io/docs/apis) | [Setup Guide](https://universalmcp.app/mcp/moodle) |
-| **TalentLMS** | Bearer Token | `https://api.universalmcp.app/mcp/talentlms` | [Vendor Site](https://www.talentlms.com) | [Setup Guide](https://universalmcp.app/mcp/talentlms) |
-| **KnowBe4** | OAuth 2.0 | `https://api.universalmcp.app/mcp/knowbe4` | [API Docs](https://catalogartifact.azureedge.net/publicartifacts/knowbe41757596355407.phisher-bb37e9e9-434b-409b-b43a-7bc72ad4ee9f/Artifacts/Documents/doc.pdf) | [Setup Guide](https://universalmcp.app/mcp/knowbe4) |
-| **Connecteam** | OAuth 2.0 | `https://api.universalmcp.app/mcp/connecteam` | [API Docs](https://connecteam.com/) | [Setup Guide](https://universalmcp.app/mcp/connecteam) |
-| **Blackbaud Education Management (ONScool / SIS)** | Bearer Token | `https://api.universalmcp.app/mcp/blackbaud-education-management-onscool-sis` | [Vendor Site](https://www.blackbaud.com) | [Setup Guide](https://universalmcp.app/mcp/blackbaud-education-management-onscool-sis) |
-| **Skilljar** | Bearer Token | `https://api.universalmcp.app/mcp/skilljar` | [Vendor Site](https://www.skilljar.com) | [Setup Guide](https://universalmcp.app/mcp/skilljar) |
-| **Hotmart** | OAuth 2.0 | `https://api.universalmcp.app/mcp/hotmart` | [API Docs](https://developers.hotmart.com/docs/en/start/about/) | [Setup Guide](https://universalmcp.app/mcp/hotmart) |
-| **ClickMeeting** | OAuth 2.0 | `https://api.universalmcp.app/mcp/clickmeeting` | [API Docs](https://weavz.io/integrations/clickmeeting) | [Setup Guide](https://universalmcp.app/mcp/clickmeeting) |
-| **360Learning** | Bearer Token | `https://api.universalmcp.app/mcp/360learning` | [Vendor Site](https://360learning.com/) | [Setup Guide](https://universalmcp.app/mcp/360learning) |
-| **Brightwheel** | Bearer Token | `https://api.universalmcp.app/mcp/brightwheel` | [Vendor Site](https://mybrightwheel.com) | [Setup Guide](https://universalmcp.app/mcp/brightwheel) |
-| **LearnDash** | OAuth 2.0 | `https://api.universalmcp.app/mcp/learndash` | [API Docs](https://liquidweb.com) | [Setup Guide](https://universalmcp.app/mcp/learndash) |
-| **Udemy for Business** | OAuth 2.0 | `https://api.universalmcp.app/mcp/udemy-for-business` | [API Docs](https://drive.google.com/file/d/1Ad_RIkaNFNIBswYZBFRGqrcEbFNWoEoB/view) | [Setup Guide](https://universalmcp.app/mcp/udemy-for-business) |
-| **Frontline Education** | Bearer Token | `https://api.universalmcp.app/mcp/frontline-education` | [Vendor Site](https://www.frontlineeducation.com) | [Setup Guide](https://universalmcp.app/mcp/frontline-education) |
-| **Thought Industries** | Bearer Token | `https://api.universalmcp.app/mcp/thought-industries` | [Vendor Site](https://www.thoughtindustries.com) | [Setup Guide](https://universalmcp.app/mcp/thought-industries) |
-| **HealthStream CloudCME & eeds** | Bearer Token | `https://api.universalmcp.app/mcp/healthstream-cloudcme-eeds` | [API Docs](https://www.healthstream.com/platform/developer-portal) | [Setup Guide](https://universalmcp.app/mcp/healthstream-cloudcme-eeds) |
+| Software | Category | Description | Connect |
+|---|---|---|---|
+| [Action Network](https://universalmcp.app/mcp/action-network) | Education & Nonprofit/Civic | Query Action Network petitions, fundraising events, supporter activist lists, and mas... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/action-network) |
+| [TeacherEase](https://universalmcp.app/mcp/teacherease) | Education & Nonprofit/Civic | Query TeacherEase student rosters, standards-based gradebooks, attendance logs, and s... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/teacherease) |
+| [Ngp Van](https://universalmcp.app/mcp/ngp-van) | Education & Nonprofit/Civic | Query NGP VAN supporter records, event sign-ups, and canvass activity from your AI ag... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/ngp-van) |
+| [Instructure](https://universalmcp.app/mcp/instructure) | Education & Nonprofit/Civic | Empower learning with Instructure’s LMS and edtech solutions for K-12, higher educati... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/instructure) |
+| [Overleaf](https://universalmcp.app/mcp/overleaf) | Education & Nonprofit/Civic | Online collaborative LaTeX editor for research, universities and businesses. | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/overleaf) |
+| [Fourwaves](https://universalmcp.app/mcp/fourwaves) | Education & Nonprofit/Civic | Conference management platform for academic events: abstracts, peer review, registrat... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/fourwaves) |
+| [ChatPDF](https://universalmcp.app/mcp/chatpdf) | Education & Nonprofit/Civic | AI chat over PDFs, files and web pages, with a backend API to add sources and query d... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/chatpdf) |
+| [BigBlueButton](https://universalmcp.app/mcp/bigbluebutton) | Education & Nonprofit/Civic | Open source virtual classroom with whiteboard, documents and breakout rooms for teach... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/bigbluebutton) |
+| [AhaSlides](https://universalmcp.app/mcp/ahaslides) | Education & Nonprofit/Civic | Interactive presentations with live quizzes, polls, word clouds and Q&A for meetings... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/ahaslides) |
+| [Certifier](https://universalmcp.app/mcp/certifier) | Education & Nonprofit/Civic | Platform to design, issue, verify and track digital certificates and badges in bulk. | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/certifier) |
+| [Class](https://universalmcp.app/mcp/class) | Education & Nonprofit/Civic | Virtual instructor-led classroom add-on for Zoom and Microsoft Teams with LMS integra... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/class) |
+| [Genially](https://universalmcp.app/mcp/genially) | Education & Nonprofit/Civic | AI-assisted interactive content and eLearning authoring with SCORM/xAPI export and LM... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/genially) |
+| [Guidebook](https://universalmcp.app/mcp/guidebook) | Education & Nonprofit/Civic | Event management platform that helps planners create branded mobile event apps, manag... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/guidebook) |
+| [CivicPlus](https://universalmcp.app/mcp/civicplus) | Education & Nonprofit/Civic | Education & Nonprofit/Civic software (civicplus.com) | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/civicplus) |
+| [marimo](https://universalmcp.app/mcp/marimo) | Education & Nonprofit/Civic | Explore data and build apps seamlessly with marimo, a next-generation Python notebook. | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/marimo) |
 
 ---
 
-## Quickstart Setup by AI Client
+## Browse All 1,814 Education & LMS MCP Servers (8 Shards)
 
-Connect the flagship hub (`https://api.universalmcp.app/mcp`) to reach all of your linked business apps at once, or paste any dedicated endpoint from [`stacks/`](./stacks/) (for example, `https://api.universalmcp.app/mcp/moodle`).
+Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under [`stacks/`](./stacks/) so GitHub and search crawlers index 100% of endpoints without truncation:
 
-### ChatGPT
-
-1. Open **ChatGPT** and go to **Settings -> Apps & Connectors -> Create** (Developer Mode or Custom Connector).
-2. Enter `Moodle` (or `UniversalMCP`) as the name and paste `https://api.universalmcp.app/mcp/moodle`.
-3. Select **OAuth** authentication, click **Create**, sign in to your UniversalMCP account, and click **Allow**.
-
-### Claude (Web & Desktop)
-
-1. Open **Claude** (`claude.ai` or Claude Desktop) and go to **Settings -> Connectors -> Add custom connector**.
-2. Name it `Moodle` (or `UniversalMCP`) and paste `https://api.universalmcp.app/mcp/moodle`.
-3. Complete the OAuth 2.0 browser sign-in prompt to enable it across Claude web, desktop, and mobile.
-
-### Claude Code
-
-Run in your terminal (see [`examples/claude-code.sh`](./examples/claude-code.sh)):
-
-```bash
-claude mcp add --transport http moodle https://api.universalmcp.app/mcp/moodle
-```
-
-### Cursor
-
-Add to `~/.cursor/mcp.json` or `.cursor/mcp.json` (see [`examples/mcp.json`](./examples/mcp.json)):
-
-```json
-{
-  "mcpServers": {
-    "universalmcp": {
-      "url": "https://api.universalmcp.app/mcp"
-    },
-    "moodle": {
-      "url": "https://api.universalmcp.app/mcp/moodle"
-    },
-    "talentlms": {
-      "url": "https://api.universalmcp.app/mcp/talentlms"
-    },
-    "knowbe4": {
-      "url": "https://api.universalmcp.app/mcp/knowbe4"
-    }
-  }
-}
-```
-
-### VS Code (GitHub Copilot / MCP)
-
-Add to `.vscode/mcp.json` (see [`examples/vscode-mcp.json`](./examples/vscode-mcp.json)):
-
-```json
-{
-  "servers": {
-    "universalmcp": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp"
-    },
-    "moodle": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/moodle"
-    },
-    "talentlms": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/talentlms"
-    },
-    "knowbe4": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/knowbe4"
-    }
-  }
-}
-```
-
-### Windsurf
-
-Add to `~/.codeium/windsurf/mcp_config.json`:
-
-```json
-{
-  "mcpServers": {
-    "universalmcp": {
-      "serverUrl": "https://api.universalmcp.app/mcp"
-    }
-  }
-}
-```
+| Shard | Tools | Alphabetical Range | File Size | Endpoint Table |
+|---|---:|---|---:|---|
+| **Part 001** | 240 | `1 School` to `Case Management Hub` | 59.9 KB | [Browse 240 Tools](./stacks/part-001.md) |
+| **Part 002** | 238 | `Caseine` to `e-Schooling` | 60.1 KB | [Browse 238 Tools](./stacks/part-002.md) |
+| **Part 003** | 239 | `E3 School Safety Platform` to `GradBot` | 60.0 KB | [Browse 239 Tools](./stacks/part-003.md) |
+| **Part 004** | 240 | `GradClip` to `Loam` | 60.1 KB | [Browse 240 Tools](./stacks/part-004.md) |
+| **Part 005** | 239 | `LocalGov Drupal CMS` to `PayBee` | 60.1 KB | [Browse 239 Tools](./stacks/part-005.md) |
+| **Part 006** | 238 | `PDF Craft` to `Sensei LMS` | 60.0 KB | [Browse 238 Tools](./stacks/part-006.md) |
+| **Part 007** | 239 | `Sensory Scribe` to `uLearnBox` | 59.9 KB | [Browse 239 Tools](./stacks/part-007.md) |
+| **Part 008** | 141 | `Uncommon Giving` to `Škola Online` | 35.7 KB | [Browse 141 Tools](./stacks/part-008.md) |
 
 ---
 
-## Example AI Prompts
-
-- "Pull course completion rates and overdue assignments across active cohorts in our LMS."
-- "Summarize new student enrollments, attendance trends, and tuition balances for this term."
-- "Identify learners who have not logged in for 14+ days so instructors can follow up."
-- "Generate a continuing education credit summary for upcoming certification renewals."
-
----
-
-## Security, Permissions & Pricing
-
-- **Zero stored business records:** UniversalMCP operates as a stateless pass-through MCP connector. Your credentials never appear in AI chat threads, and business records are never stored at rest or used to train AI models.
-- **View-only defaults & 1-click disconnect:** New connections start in view-only mode with a timestamped activity timeline and instant 1-click disconnect.
-- **Per-user, per-area permissions:** Share company connections safely with teammates while controlling exactly which software areas each user can view or update.
-- **100% free for everyone:** Free for individuals and teams (`$0/month`), unlimited apps, unlimited users, and no credit card required.
-
----
-
-## Full UniversalMCP Vertical Repository Network (16,893 Free MCP Servers)
-
-- **[`LancasterAgentic/universalmcp`](https://github.com/LancasterAgentic/universalmcp)** - Flagship UniversalMCP Hub & A-Z Directory (16,893 Apps)
-- **[`LancasterAgentic/openapi-to-mcp`](https://github.com/LancasterAgentic/openapi-to-mcp)** - Convert Any OpenAPI, Swagger, or REST API to Remote MCP
-
-| Vertical Repository | Apps | Focus |
-|---|---:|---|
-| [`LancasterAgentic/accounting-erp-mcp-servers`](https://github.com/LancasterAgentic/accounting-erp-mcp-servers) | 905 | Accounting & ERP |
-| [`LancasterAgentic/ai-automation-mcp-servers`](https://github.com/LancasterAgentic/ai-automation-mcp-servers) | 1,841 | AI & Automation |
-| [`LancasterAgentic/business-operations-mcp-servers`](https://github.com/LancasterAgentic/business-operations-mcp-servers) | 341 | Business Operations & Vertical SaaS |
-| [`LancasterAgentic/communications-productivity-mcp-servers`](https://github.com/LancasterAgentic/communications-productivity-mcp-servers) | 2,400 | Communications & Productivity |
-| [`LancasterAgentic/construction-real-estate-mcp-servers`](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers) | 186 | Construction & Real Estate |
-| [`LancasterAgentic/crm-sales-mcp-servers`](https://github.com/LancasterAgentic/crm-sales-mcp-servers) | 1,615 | CRM & Sales |
-| [`LancasterAgentic/customer-support-mcp-servers`](https://github.com/LancasterAgentic/customer-support-mcp-servers) | 333 | Customer Support & ITSM |
-| [`LancasterAgentic/data-analytics-bi-mcp-servers`](https://github.com/LancasterAgentic/data-analytics-bi-mcp-servers) | 963 | Data, Analytics & BI |
-| [`LancasterAgentic/devops-security-mcp-servers`](https://github.com/LancasterAgentic/devops-security-mcp-servers) | 1,943 | DevOps, Cloud & Security |
-| [`LancasterAgentic/ecommerce-mcp-servers`](https://github.com/LancasterAgentic/ecommerce-mcp-servers) | 626 | E-Commerce & Retail |
-| [`LancasterAgentic/education-lms-mcp-servers`](https://github.com/LancasterAgentic/education-lms-mcp-servers) *(this repo)* | 266 | Education & LMS |
-| [`LancasterAgentic/field-service-mcp-servers`](https://github.com/LancasterAgentic/field-service-mcp-servers) | 395 | Field Service, Trades & Automotive |
-| [`LancasterAgentic/finance-fintech-mcp-servers`](https://github.com/LancasterAgentic/finance-fintech-mcp-servers) | 356 | Finance, FinTech & Insurance |
-| [`LancasterAgentic/healthcare-medical-mcp-servers`](https://github.com/LancasterAgentic/healthcare-medical-mcp-servers) | 390 | Healthcare & Medical |
-| [`LancasterAgentic/hospitality-events-mcp-servers`](https://github.com/LancasterAgentic/hospitality-events-mcp-servers) | 405 | Hospitality, Events & Leisure |
-| [`LancasterAgentic/hr-payroll-mcp-servers`](https://github.com/LancasterAgentic/hr-payroll-mcp-servers) | 644 | HR, Payroll & Recruiting |
-| [`LancasterAgentic/legal-compliance-mcp-servers`](https://github.com/LancasterAgentic/legal-compliance-mcp-servers) | 281 | Legal & Compliance |
-| [`LancasterAgentic/logistics-supply-chain-mcp-servers`](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers) | 196 | Logistics, Freight & Fleet |
-| [`LancasterAgentic/manufacturing-inventory-mcp-servers`](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers) | 561 | Manufacturing, Inventory & Wholesale |
-| [`LancasterAgentic/marketing-analytics-mcp-servers`](https://github.com/LancasterAgentic/marketing-analytics-mcp-servers) | 1,533 | Marketing & Growth |
-| [`LancasterAgentic/nonprofit-mcp-servers`](https://github.com/LancasterAgentic/nonprofit-mcp-servers) | 153 | Nonprofit, Fundraising & Civic |
-| [`LancasterAgentic/project-management-mcp-servers`](https://github.com/LancasterAgentic/project-management-mcp-servers) | 560 | Project Management & Workspaces |
-
----
-
-## Links & Legal
-
-- **Homepage:** [https://universalmcp.app](https://universalmcp.app)
-- **Full 16,893+ App Directory:** [https://universalmcp.app/directory/](https://universalmcp.app/directory/)
-- **Official MCP Registry:** [app.universalmcp/hub](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
-- **Glama Connector Listing:** [glama.ai/mcp/connectors/app.universalmcp/hub](https://glama.ai/mcp/connectors/app.universalmcp/hub)
-- **Privacy Policy:** [https://universalmcp.app/privacy](https://universalmcp.app/privacy)
-- **Terms of Service:** [https://universalmcp.app/terms](https://universalmcp.app/terms)
-- **Contact:** `ops@universalmcp.app`
-
-Operated by **Lancaster Agentic LLC**. Licensed under the [MIT License](./LICENSE).
+*Operated by **Lancaster Agentic LLC**. Universal MCP is an independent platform and is not affiliated with third-party software vendors listed in this catalog.*
