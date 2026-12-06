@@ -180,4 +180,4 @@ Powered by **[Universal MCP](https://universalmcp.app)** (**167,877** clean dedu
 - **Live Web Directory Category:** [Education & LMS on universalmcp.app](https://universalmcp.app/category/education-and-nonprofit-civic)
 - **Static HTML Docs Mirror:** [lancasteragentic.github.io/education-lms/library-campus-operations/](https://lancasteragentic.github.io/education-lms/library-campus-operations/)
 - **Flagship Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
-- **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
+- **Operator:** **Lancaster Agentic LLC** (`Sarasota, FL, USA`; `support@lancasteragentic.com`)
