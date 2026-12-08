@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "universalmcp": {
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "moodle": {
+      "url": "https://api.universalmcp.app/mcp/moodle"
+    },
+    "talentlms": {
+      "url": "https://api.universalmcp.app/mcp/talentlms"
+    },
+    "knowbe4": {
+      "url": "https://api.universalmcp.app/mcp/knowbe4"
+    }
+  }
+}

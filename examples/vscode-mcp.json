@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "moodle": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/moodle"
+    },
+    "talentlms": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/talentlms"
+    },
+    "knowbe4": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/knowbe4"
+    }
+  }
+}
